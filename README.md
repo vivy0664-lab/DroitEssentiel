@@ -1,6 +1,6 @@
-# Droit au But
+# Droit essentiel
 
-Site de révision et de pratique du droit français : fiches par année et par matière, quiz, sujets corrigés, procédures, outils de calcul, codes (Code civil, Code pénal, Code du travail…) et jurisprudence consultables hors ligne.
+Tout droit à l'essentiel. La boîte à outils du juriste, en formation ou en exercice : site de révision et de pratique du droit français, en ligne sur https://vivy0664-lab.github.io/DroitEssentiel/ : fiches par année et par matière, quiz, sujets corrigés, procédures, outils de calcul, codes (Code civil, Code pénal, Code du travail…) et jurisprudence consultables hors ligne.
 
 ## Structure
 

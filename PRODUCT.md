@@ -22,7 +22,7 @@ Both audiences use the site in four situations, all confirmed:
 
 ## Product Purpose
 
-A free, French-language legal library that takes a reader from understanding a rule to applying it: subject sheets at three reading depths (Synthèse, Développé, Détaillé), quizzes, exam-style subjects with separate model answers, procedures, calculators, legal codes and case law, and current legal news. Success means a student or practitioner finds the rule, its sources and its traps quickly, and can rely on it.
+A French-language legal library, free to start (some access is planned to become paid later, hence "Gratuit pour commencer"), that takes a reader from understanding a rule to applying it: subject sheets at three reading depths (Synthèse, Développé, Détaillé), quizzes, exam-style subjects with separate model answers, procedures, calculators, legal codes and case law, and current legal news. Success means a student or practitioner finds the rule, its sources and its traps quickly, and can rely on it.
 
 ## Positioning
 
@@ -30,7 +30,7 @@ One place where revision material and practice material sit side by side, source
 
 ## Operating Context
 
-- Published as a static site on GitHub Pages (https://vivy0664-lab.github.io/DroitAuBut/), originally built as a claude.ai artifact that still exists in parallel.
+- Published as a static site on GitHub Pages (https://vivy0664-lab.github.io/DroitEssentiel/), originally built as a claude.ai artifact that still exists in parallel.
 - A cloud routine updates the data every Monday and only replaces marked data blocks inside `index.html` (PISTE data, WEEKLY quiz) plus `juris/*.json`; the rest of the page is hand-maintained. See `maj/CONSIGNES.md`.
 - Legal codes (`codes/*.json`) and case law (`juris/*.json`) load on demand; progress, preferences and the error notebook are stored in the browser (`localStorage`).
 - Navigation is organised as a library: floors are years (L1 to M2), a shelf holds the subjects as book spines, and an opened volume shows tabs (fiche, quiz, cas pratiques, dissertations, commentaires, outils, procédures).
@@ -46,7 +46,7 @@ One place where revision material and practice material sit side by side, source
 ## Brand Commitments
 
 - The library metaphor is binding: floors (years), a shelf of subjects shown as book spines, and opening a volume.
-- The name "Droit au But", the teal and navy palette and the current typography are not binding and may evolve.
+- The name "Droit essentiel" (formerly "Droit au But", renamed on 2026-12-03; title "Tout droit à l'essentiel.", tagline "La boîte à outils du juriste, en formation ou en exercice."), the teal and navy palette and the current typography are not binding and may evolve.
 
 ## Evidence on Hand
 
